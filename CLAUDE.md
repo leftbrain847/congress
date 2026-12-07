@@ -19,6 +19,7 @@
 - **Small PRs.** One purpose each. Split anything J can't check from a phone in about a minute.
 - **Check before explaining.** Read the log, run the test, open the file. A guess is labeled as a guess.
 - **Include a ready-to-paste Claude Code prompt** in each PR, as the alternative to merging.
+- **Use the skills, and say so.** Open, review and merge every PR with the ship-pr skill; homepage and tile changes use the homepage skill; one change across many repos uses fleet-sweep. Whenever a skill runs, tell J in one line ("Using skill: ship-pr") and add `Skill: <name>` to the PR body, so J sees which skills run.
 
 ## Repo notes
 - Tunables live only in `config/settings.yaml`; the front end reads the mirrored `settings.json`. Never put a threshold or count in code.
